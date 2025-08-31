@@ -1,0 +1,101 @@
+h1{
+    text-align: center;
+}
+
+.grid_todo{
+    display: grid;
+    grid-template-columns: 700px 150px 100px;
+    margin: 15px;
+    column-gap: 25px;
+    row-gap: 20px;
+    margin-top: 20px;
+    align-items: center;
+    font-weight: 700;
+    font-size: 24px;
+    text-transform: capitalize;
+    color: rgb(0, 0, 0);
+}
+#inpt , #tododate{
+    font-size: 15px;
+    padding: 10px;
+    border-radius: 24px;
+    border: 1px solid black;
+    font-weight: 500;  
+    cursor: pointer; 
+}
+
+#todo_delete{
+    font-size: 14px;
+    padding:10ppx;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    height: 40px;
+    
+}
+#todo_delete:hover{
+    font-size: 16px;   
+}
+
+#adder{
+    font-size: 15px;
+    padding: 10px;
+    background-color: rgb(0, 255, 38);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#adder:hover{
+    font-size: 17px;
+    
+}
+#adder:active{
+    font-size: 13px;
+}
+
+body{
+    
+    background-image: url(Copilot_2.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#sizo{
+    font-size:50px;
+    
+}
+
+h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 3.2rem;
+  color: #2d3436; /* Deep gray for contrast */
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+  position: relative;
+  animation: fadeIn 1s ease-in-out;
+}
+
+h1::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+   /* Teal accent */
+  border-radius: 2px;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
